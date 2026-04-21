@@ -53,3 +53,6 @@ function clearDisplay() {
 function deleteLast() {
   display.value = display.value.slice(0, -1);
 }
+function add(a, b) {
+  return a + b;
+}
